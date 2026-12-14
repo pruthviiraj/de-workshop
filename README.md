@@ -1,2 +1,3 @@
-# DE-Projects
-In this repo i'm going to publish my projects
+# de-workshop
+
+This repo is for data engineering workshops and exploration.
